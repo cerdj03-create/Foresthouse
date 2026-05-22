@@ -1,0 +1,6 @@
+{
+  "name": "Домик в лесу",
+  "description": "Премиальный эко-отель в лесу. Потрясающая природа предгорья, баня, теплый бассейн, река и озеро.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
